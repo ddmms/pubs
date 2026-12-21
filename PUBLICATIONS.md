@@ -1,7 +1,7 @@
 # Group Publications
 
 *Auto-generated via ORCID Public API*
-*Last updated: 2026-12-14*
+*Last updated: 2026-12-21*
 
 ## 2026
 
